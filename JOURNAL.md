@@ -1,7 +1,7 @@
 ---
 title: "Devboard"
 github: "https://github.com/poggersv2/devboard"
-description: "my own very cool devboard"
+description: "my own very cool devboard with an ESP32-S3-WROOM-1 module"
 created_at: "2026-12-09"
 total_time: "2h 12m"
 ---
