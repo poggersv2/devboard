@@ -1,6 +1,12 @@
-/.DS_Store
-/C:\Users\User\Desktop\kleplace.log
-/_autosave-devboard.kicad_pcb
-/~devboard.kicad_pcb.lck
-/~devboard.kicad_pro.lck
-/~devboard.kicad_sch.lck
+# macOS system files
+.DS_Store
+
+# KiCad temporary, lock, and backup files
+*.lck
+_autosave-*
+*-backups/
+*.bak
+*.kicad_prl
+
+# Stray plugin logs
+*.log
