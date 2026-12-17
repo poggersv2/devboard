@@ -3630,7 +3630,7 @@
 	(footprint "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
 		(layer "F.Cu")
 		(uuid "8835a11d-30b9-41c2-a11c-e049e3def3bf")
-		(at 215.95 127.7 90)
+		(at 202.75 155.82 90)
 		(property "Reference" "EN1"
 			(at 0 -2.25 90)
 			(layer "F.SilkS")
@@ -4575,7 +4575,7 @@
 	(footprint "EasyEDA:SOD-523_L1.2-W0.8-LS1.6-BI"
 		(layer "F.Cu")
 		(uuid "a5aba7ef-3583-4038-87b1-fb162fda5298")
-		(at 214.999999 123.5 180)
+		(at 201.799999 151.62 180)
 		(property "Reference" "D1"
 			(at 0 1.25 0)
 			(layer "F.SilkS")
@@ -6601,7 +6601,7 @@
 	(footprint "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
 		(layer "F.Cu")
 		(uuid "c6d845cd-2be7-49b5-b799-aad556885bba")
-		(at 224.3 151.975)
+		(at 225.4 152.835)
 		(descr "USB Type C, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2204071530_G-Switch-GT-USB-7010ASV_C2988369.pdf")
 		(tags "USB C Type-C Receptacle SMD")
 		(property "Reference" "J2"
@@ -8369,7 +8369,7 @@
 	(footprint "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
 		(layer "F.Cu")
 		(uuid "fefb5d6a-825e-46fc-8acd-94fba5b7eb60")
-		(at 201.56 155.755)
+		(at 214.35 153)
 		(descr "USB Type C, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2204071530_G-Switch-GT-USB-7010ASV_C2988369.pdf")
 		(tags "USB C Type-C Receptacle SMD")
 		(property "Reference" "J4"
@@ -10146,14 +10146,6 @@
 		(uuid "ea719be3-dd49-42d4-87f7-62b8fb65ca3d")
 	)
 	(via
-		(at 223.250521 112.599479)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "USB_D-")
-		(uuid "159575ef-a80c-4405-b934-ffb0e17676ad")
-	)
-	(via
 		(at 211.45 107.52)
 		(size 0.6)
 		(drill 0.3)
@@ -10168,14 +10160,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "USB_D+")
 		(uuid "0f9415c5-2496-4741-85f9-60e76a83006c")
-	)
-	(via
-		(at 222.649479 113.200521)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "USB_D+")
-		(uuid "8cd339a0-2264-4fdd-ab4a-4f64953c8b52")
 	)
 	(embedded_fonts no)
 )
