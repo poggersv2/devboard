@@ -1,0 +1,82 @@
+kibot:
+  version: 1
+
+import:
+  - file: JLCPCB
+    definitions:
+      _KIBOT_IMPORT_DIR: 'fab/JLCPCB'
+      _KIBOT_BOM_ENABLED: true
+      _KIBOT_POS_ENABLED: true
+  - file: PCBWay
+    definitions: { _KIBOT_IMPORT_DIR: 'fab/PCBWay' }
+  - file: Elecrow
+    definitions: { _KIBOT_IMPORT_DIR: 'fab/Elecrow' }
+  - file: FusionPCB
+    definitions: { _KIBOT_IMPORT_DIR: 'fab/FusionPCB' }
+  - file: P-Ban        # >8 layers: also set _KIBOT_GERBER_LAYERS (see KiBot docs)
+    definitions: { _KIBOT_IMPORT_DIR: 'fab/P-Ban' }
+
+
+  - file: 3DRender_top
+    definitions: { _KIBOT_IMPORT_DIR: 'docs/3d' }
+  - file: 3DRender_bottom
+    definitions: { _KIBOT_IMPORT_DIR: 'docs/3d' }
+  - file: ExportProject          # self-contained zip of project + libs + 3D models
+    definitions: { _KIBOT_IMPORT_DIR: 'project_export' }
+
+
+# preflight:
+#   run_erc: true
+#   run_drc: true
+
+outputs:
+
+  - name: generic_gerbers
+    comment: Generic gerbers for any fab
+    type: gerber
+    dir: fab/Generic
+    layers:
+      - copper
+      - F.SilkS
+      - B.SilkS
+      - F.Mask
+      - B.Mask
+      - F.Paste
+      - B.Paste
+      - Edge.Cuts
+
+  - name: generic_drill
+    comment: Generic drill files
+    type: excellon
+    dir: fab/Generic
+    options:
+      pth_and_npth_single_file: false
+
+  - name: generic_zip
+    comment: Zip of generic gerbers + drill
+    type: compress
+    dir: fab/Generic
+    options:
+      output: '%f-generic-fab.zip'
+      move_files: true
+      files:
+        - from_output: generic_gerbers
+        - from_output: generic_drill
+
+  # ---- Documentation ----
+  - name: schematic_pdf
+    type: pdf_sch_print
+    dir: docs
+
+  - name: bom
+    type: bom
+    dir: docs
+
+  - name: ibom
+    type: ibom
+    dir: docs
+
+  # ---- 3D ----
+  - name: step_model
+    type: step
+    dir: docs/3d
