@@ -13,8 +13,6 @@ import:
     definitions: { _KIBOT_IMPORT_DIR: 'fab/Elecrow' }
   - file: FusionPCB
     definitions: { _KIBOT_IMPORT_DIR: 'fab/FusionPCB' }
-  - file: P-Ban        # >8 layers: also set _KIBOT_GERBER_LAYERS (see KiBot docs)
-    definitions: { _KIBOT_IMPORT_DIR: 'fab/P-Ban' }
 
 
   - file: 3DRender_top
@@ -78,5 +76,7 @@ outputs:
 
   # ---- 3D ----
   - name: step_model
-    type: step
+    type: export_3d
     dir: docs/3d
+    options:
+      format: step
