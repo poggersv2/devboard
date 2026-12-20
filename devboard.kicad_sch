@@ -9383,114 +9383,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Q_NPN_1")
-		(lib_id "Device:Q_NPN")
-		(at 208.28 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0f1eaa7f-ff91-4b1a-b9ca-de8337ce98a8")
-		(property "Reference" "Q2"
-			(at 213.36 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Q_NPN"
-			(at 213.36 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "NPN bipolar junction transistor"
-			(at 208.28 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C49581"
-			(at 208.28 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "L8050QLT1G"
-			(at 208.28 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "155eba47-db19-44ca-9e92-35bb89e987f0")
-		)
-		(pin "2"
-			(uuid "b417228a-63be-4775-bcca-e2741a75b94d")
-		)
-		(pin "1"
-			(uuid "89eae19a-b36c-43f6-a93b-be03b283e559")
-		)
-		(instances
-			(project "devboard"
-				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Interface_USB:CP2102N-Axx-xQFN28")
 		(at 453.39 219.71 0)
 		(unit 1)
@@ -10402,10 +10294,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2aea0070-6494-47b3-9b5d-bfcf5ba7f558")
 		(property "Reference" "R9"
-			(at 198.12 148.59 90)
+			(at 198.12 149.606 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13112,6 +13003,114 @@
 			(project "devboard"
 				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Q_NPN_1")
+		(lib_id "Device:Q_NPN")
+		(at 208.28 153.67 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80567146-4a54-4cb7-8e57-c686442fc2a3")
+		(property "Reference" "Q2"
+			(at 213.36 154.9401 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN"
+			(at 213.36 152.4001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 213.36 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN bipolar junction transistor"
+			(at 208.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C49581"
+			(at 208.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "L8050QLT1G"
+			(at 208.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a38eb060-b25f-43c6-9efc-4c2eb2e035ac")
+		)
+		(pin "2"
+			(uuid "b3534469-1ab9-465a-92ad-c974eec50879")
+		)
+		(pin "1"
+			(uuid "18f002b4-cdef-404b-ae5f-40fd2ab2cde5")
+		)
+		(instances
+			(project "devboard"
+				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -16294,10 +16293,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e494a978-1e3e-434a-bd53-8ce4b55b07b0")
 		(property "Reference" "R8"
-			(at 198.12 130.81 90)
+			(at 198.12 131.572 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
