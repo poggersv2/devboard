@@ -5897,12 +5897,6 @@
 		)
 	)
 	(junction
-		(at 73.66 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "095a2ede-027b-4134-a6bb-5e78697d44ba")
-	)
-	(junction
 		(at 443.23 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5913,6 +5907,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12586c62-02a1-4e62-98c7-bb33f57cd8e0")
+	)
+	(junction
+		(at 99.06 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2db443ca-9754-4b5b-9982-6acac11671c2")
 	)
 	(junction
 		(at 306.07 76.2)
@@ -5981,12 +5981,6 @@
 		(uuid "856e4b97-d3d7-4d21-8023-451ca598013b")
 	)
 	(junction
-		(at 57.15 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a2ee65b-f3bd-48e2-8c16-59fc94b9efcf")
-	)
-	(junction
 		(at 433.07 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6023,22 +6017,10 @@
 		(uuid "aca6791b-3573-4535-ba22-a6446ecda292")
 	)
 	(junction
-		(at 73.66 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0215e42-3c65-4fbc-86da-41fd2efd42e0")
-	)
-	(junction
 		(at 289.56 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7eb62e5-b2dc-4a59-b175-722943b16ee3")
-	)
-	(junction
-		(at 57.15 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6e00146-1976-4e1d-bfba-a881670df2de")
 	)
 	(junction
 		(at 166.37 66.04)
@@ -6237,6 +6219,16 @@
 			(type default)
 		)
 		(uuid "0533931f-8619-42d6-99e0-c47989ab5c5b")
+	)
+	(wire
+		(pts
+			(xy 96.52 95.25) (xy 107.95 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06aac262-53e3-4512-9e50-a801dea18b0f")
 	)
 	(wire
 		(pts
@@ -6670,16 +6662,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 111.76) (xy 82.55 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c85bded-d9c9-43d7-a553-7a84a89a28fd")
-	)
-	(wire
-		(pts
 			(xy 243.84 106.68) (xy 259.08 106.68)
 		)
 		(stroke
@@ -6687,16 +6669,6 @@
 			(type default)
 		)
 		(uuid "951846d6-08e4-41f6-a208-8b742dde774a")
-	)
-	(wire
-		(pts
-			(xy 71.12 49.53) (xy 82.55 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9556a4a3-5b76-4ade-aa12-9cc77316e90b")
 	)
 	(wire
 		(pts
@@ -6770,16 +6742,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 111.76) (xy 66.04 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbad6000-1f2e-4646-a9f4-052c7d83ce72")
-	)
-	(wire
-		(pts
 			(xy 429.26 204.47) (xy 440.69 204.47)
 		)
 		(stroke
@@ -6817,16 +6779,6 @@
 			(type default)
 		)
 		(uuid "d1c5e18b-e46f-42b1-bda1-c32be6e7fdc5")
-	)
-	(wire
-		(pts
-			(xy 57.15 49.53) (xy 66.04 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d813c92a-1c5f-4596-bced-199585ba16a3")
 	)
 	(wire
 		(pts
@@ -6927,6 +6879,16 @@
 			(type default)
 		)
 		(uuid "f3fefeea-9da7-4f00-8d59-03b36c4ea0b1")
+	)
+	(wire
+		(pts
+			(xy 82.55 95.25) (xy 91.44 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f735afa7-68b3-4818-a8d5-b34a794cd4d6")
 	)
 	(wire
 		(pts
@@ -9421,110 +9383,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 73.66 53.34 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0a4758db-5fa0-4eb4-a44b-ba62fd1528cf")
-		(property "Reference" "D1"
-			(at 76.2 52.0699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D_TVS"
-			(at 76.2 54.6099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "EasyEDA:SOD-523_L1.2-W0.8-LS1.6-BI"
-			(at 73.66 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 73.66 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C41399463"
-			(at 73.66 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMF5.0A"
-			(at 73.66 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d0e086cc-80f9-405f-8311-0b3048b8636a")
-		)
-		(pin "1"
-			(uuid "5db3b5ec-b4d8-4d26-92b2-8130d5e28c0e")
-		)
-		(instances
-			(project "devboard"
-				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "Q_NPN_1")
 		(lib_id "Device:Q_NPN")
 		(at 208.28 153.67 0)
@@ -11322,84 +11180,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 82.55 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c911709-43b0-46b4-8043-cc0be9470ca1")
-		(property "Reference" "#PWR014"
-			(at 82.55 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 82.55 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 82.55 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "56081d3e-8f24-40c4-916a-7ce5981e2a4c")
-		)
-		(instances
-			(project "devboard"
-				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 41.91 20.32 0)
 		(unit 1)
@@ -12080,8 +11860,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse_Small")
-		(at 68.58 111.76 270)
+		(lib_id "power:+5V")
+		(at 107.95 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12090,29 +11870,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4b96982f-23de-414e-8244-e21a4d5a26b8")
-		(property "Reference" "F2"
-			(at 68.58 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Polyfuse_Small"
-			(at 68.58 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EasyEDA:F1812"
-			(at 63.5 113.03 0)
+		(uuid "4dc0cc7e-668f-40ac-9056-f191c10f8379")
+		(property "Reference" "#PWR014"
+			(at 107.95 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12120,11 +11880,31 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+		(property "Value" "+5V"
+			(at 107.95 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 111.76 0)
+			(at 107.95 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12134,30 +11914,8 @@
 				)
 			)
 		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 68.58 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C89647"
-			(at 68.58 111.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MF-MSMF110-2"
-			(at 68.58 111.76 90)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 107.95 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12168,15 +11926,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ec14643a-35bf-4d3e-afe5-ff2065e0907d")
-		)
-		(pin "2"
-			(uuid "84b5cc13-3d0b-4c02-a266-757889d52c20")
+			(uuid "cea27ab1-1e8b-4d7b-a3c7-7647f5eb45af")
 		)
 		(instances
 			(project "devboard"
 				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "F2")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -12958,8 +12713,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 73.66 115.57 270)
+		(lib_id "power:VBUS")
+		(at 82.55 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12968,31 +12723,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "71989493-d67b-4498-b7e9-a202f18e0931")
-		(property "Reference" "D2"
-			(at 76.2 114.2999 90)
+		(uuid "73ca3a69-439f-4566-a4c4-0ad45bcffd2c")
+		(property "Reference" "#PWR045"
+			(at 82.55 99.06 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "D_TVS"
-			(at 76.2 116.8399 90)
+		(property "Value" "VBUS"
+			(at 82.55 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:SOD-523_L1.2-W0.8-LS1.6-BI"
-			(at 73.66 115.57 0)
+		(property "Footprint" ""
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13003,7 +12757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 115.57 0)
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13013,8 +12767,8 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 73.66 115.57 0)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13023,39 +12777,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC Part" "C41399463"
-			(at 73.66 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMF5.0A"
-			(at 73.66 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1b10ceb7-aaa9-4bc7-929d-eee0a9b6ffb8")
 		)
 		(pin "1"
-			(uuid "802c34c5-8cda-480c-ac45-75c017a84466")
+			(uuid "e0395281-c616-409f-a78b-db7d819e8bc3")
 		)
 		(instances
 			(project "devboard"
 				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "D2")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -13491,84 +13220,6 @@
 			(project "devboard"
 				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 82.55 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "83bb3558-2f6c-4286-b01f-e671026f8677")
-		(property "Reference" "#PWR012"
-			(at 82.55 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 82.55 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 82.55 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e3675679-78c0-4fe5-8af1-c89e4049f9f7")
-		)
-		(instances
-			(project "devboard"
-				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -14290,6 +13941,186 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 99.06 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f00cf08-9423-4a13-8e38-2873d3a5fb7d")
+		(property "Reference" "#PWR020"
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 107.188 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e714fd24-ad53-4a4f-abb4-1f8ad6193856")
+		)
+		(instances
+			(project "devboard"
+				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse_Small")
+		(at 93.98 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1e392d4-d063-4859-97cd-61a5ebbd47b8")
+		(property "Reference" "F2"
+			(at 93.98 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse_Small"
+			(at 93.98 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:F1812"
+			(at 88.9 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+			(at 93.98 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C89647"
+			(at 93.98 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MF-MSMF110-2"
+			(at 93.98 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c85852e-d7fb-4ae3-bf16-a8b7c4255f6c")
+		)
+		(pin "2"
+			(uuid "fa7a77c7-41f6-4d28-a9ea-b5669c3b9506")
+		)
+		(instances
+			(project "devboard"
+				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 153.67 99.06 0)
 		(unit 1)
@@ -14930,109 +14761,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse_Small")
-		(at 68.58 49.53 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0ebf9a9-ed25-42d2-8845-b42053524083")
-		(property "Reference" "F1"
-			(at 68.58 43.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Polyfuse_Small"
-			(at 68.58 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EasyEDA:F1812"
-			(at 63.5 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C89647"
-			(at 68.58 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MF-MSMF110-2"
-			(at 68.58 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "615eb94b-abf9-4d89-94a5-5d3e951d3b40")
-		)
-		(pin "2"
-			(uuid "cbb7af94-8aa9-43c5-bafc-0785ff2816db")
-		)
-		(instances
-			(project "devboard"
-				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:TLV75733PDBV")
 		(at 166.37 58.42 0)
 		(unit 1)
@@ -15275,6 +15003,110 @@
 			(project "devboard"
 				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 99.06 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5439832-abf2-4490-94a7-914b21970ac3")
+		(property "Reference" "D2"
+			(at 101.6 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D_TVS"
+			(at 101.6 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EasyEDA:SOD-523_L1.2-W0.8-LS1.6-BI"
+			(at 99.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 99.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C41399463"
+			(at 99.06 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMF5.0A"
+			(at 99.06 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c60a2d4a-d6b9-4f19-ace7-1b47789675ee")
+		)
+		(pin "1"
+			(uuid "b1122fef-607e-4187-a831-61028332f937")
+		)
+		(instances
+			(project "devboard"
+				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -16735,83 +16567,6 @@
 			(project "devboard"
 				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 73.66 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9962d56-0fe6-43e2-95df-b0384df6529a")
-		(property "Reference" "#PWR020"
-			(at 73.66 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 73.66 123.698 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72c1d94e-1cdf-42ed-a3a2-a8d80d97f458")
-		)
-		(instances
-			(project "devboard"
-				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
