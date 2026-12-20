@@ -11,8 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        # with:
-        #   submodules: recursive   # uncomment if you use submodules for libraries
 
       - uses: INTI-CMNB/KiBot@v1.9.1 
         with:
