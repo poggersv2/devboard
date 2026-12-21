@@ -5155,6 +5155,12 @@
 		(uuid "1933adf1-c7b1-4128-9284-5ff5303ad842")
 	)
 	(junction
+		(at 57.15 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19dc00ea-6397-4b2d-a343-d84b135612ad")
+	)
+	(junction
 		(at 195.58 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5458,6 +5464,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 153.67) (xy 203.2 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c43c0c7-57aa-44ff-a21f-e9f913c8d33a")
+	)
+	(wire
+		(pts
 			(xy 142.24 104.14) (xy 146.05 104.14)
 		)
 		(stroke
@@ -5548,16 +5564,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 153.67) (xy 203.2 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1edb9416-2d59-4d93-80d3-4b000788d5d1")
-	)
-	(wire
-		(pts
 			(xy 193.04 153.67) (xy 194.31 153.67)
 		)
 		(stroke
@@ -5628,7 +5634,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 49.53) (xy 76.2 49.53)
+			(xy 54.61 49.53) (xy 57.15 49.53)
 		)
 		(stroke
 			(width 0)
@@ -5665,16 +5671,6 @@
 			(type default)
 		)
 		(uuid "41103bc3-370e-4215-8b99-bcbc07ffa83e")
-	)
-	(wire
-		(pts
-			(xy 236.22 86.36) (xy 236.22 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4126eb70-ffda-45cd-bf4c-d3e17e8d5178")
 	)
 	(wire
 		(pts
@@ -5745,6 +5741,16 @@
 			(type default)
 		)
 		(uuid "59f2a0e2-af40-4296-8b28-1654ed1d7780")
+	)
+	(wire
+		(pts
+			(xy 208.28 130.81) (xy 210.82 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d4f5fe4-76a5-4958-a641-aa4ba2b86063")
 	)
 	(wire
 		(pts
@@ -5848,16 +5854,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 135.89) (xy 203.2 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87fe0896-f569-4c1e-a5a5-7984427517bb")
-	)
-	(wire
-		(pts
 			(xy 236.22 86.36) (xy 274.32 86.36)
 		)
 		(stroke
@@ -5905,6 +5901,16 @@
 			(type default)
 		)
 		(uuid "b278391e-a825-4576-a063-7749f1816c20")
+	)
+	(wire
+		(pts
+			(xy 57.15 49.53) (xy 76.2 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d81397-08e9-4f21-a0e8-9d292a7dc407")
 	)
 	(wire
 		(pts
@@ -5998,7 +6004,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 140.97) (xy 194.31 140.97)
+			(xy 208.28 140.97) (xy 194.31 140.97)
 		)
 		(stroke
 			(width 0)
@@ -8402,7 +8408,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 236.22 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8646,7 +8652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 306.07 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8736,7 +8742,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 57.15 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8904,7 +8910,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 198.12 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9600,7 +9606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 179.07 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9928,7 +9934,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 128.27 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10145,7 +10151,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
 			(at 213.36 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11087,7 +11093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 146.05 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11334,7 +11340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 57.15 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11504,7 +11510,7 @@
 	(symbol
 		(lib_name "Q_NPN_1")
 		(lib_id "Device:Q_NPN")
-		(at 208.28 135.89 0)
+		(at 205.74 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11515,7 +11521,7 @@
 		(fields_autoplaced yes)
 		(uuid "80d015dc-9cce-4f1e-b36c-3aadabdd721e")
 		(property "Reference" "Q1"
-			(at 213.36 134.6199 0)
+			(at 210.82 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11526,7 +11532,7 @@
 			)
 		)
 		(property "Value" "Q_NPN"
-			(at 213.36 137.1599 0)
+			(at 210.82 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11537,7 +11543,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 213.36 133.35 0)
+			(at 210.82 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11548,7 +11554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 135.89 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11559,7 +11565,7 @@
 			)
 		)
 		(property "Description" "NPN bipolar junction transistor"
-			(at 208.28 135.89 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11570,7 +11576,7 @@
 			)
 		)
 		(property "LCSC Part" "C49581"
-			(at 208.28 135.89 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11581,7 +11587,7 @@
 			)
 		)
 		(property "MPN" "L8050QLT1G"
-			(at 208.28 135.89 0)
+			(at 205.74 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11687,6 +11693,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 57.15 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f0991e2-347a-42d0-8767-5849b3034f61")
+		(property "Reference" "#PWR022"
+			(at 57.15 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 57.15 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 57.15 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39e54ada-0734-41f7-8a96-08ae6fdee992")
+		)
+		(instances
+			(project "devboard"
+				(path "/4d88f215-622b-4170-876e-f99fb208c29d"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 151.13 58.42 0)
 		(unit 1)
@@ -11719,7 +11803,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 151.13 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11811,7 +11895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 133.35 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12123,7 +12207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 139.7 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12852,7 +12936,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 57.15 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -12945,7 +13029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 257.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -13113,7 +13197,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 57.15 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13425,7 +13509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 236.22 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13868,7 +13952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 198.12 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -14158,7 +14242,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 295.91 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14686,7 +14770,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 195.58 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14779,7 +14863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 213.36 54.61 0)
 			(hide yes)
 			(show_name no)
